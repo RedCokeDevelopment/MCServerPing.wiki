@@ -13,3 +13,5 @@ Gradle:
 ```
 implementation 'dev.redcoke:mcserverping:0.1.2'
 ```
+
+any questions? [join our discord server for help!](https://discord.gg/7BRGs6F)
