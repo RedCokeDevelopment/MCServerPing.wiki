@@ -5,7 +5,7 @@ Maven:
 <dependency>
     <groupId>dev.redcoke</groupId>
     <artifactId>mcserverping</artifactId>
-    <version>{Version}</version>
+    <version>0.1.2</version>
 </dependency>
 ```
 
