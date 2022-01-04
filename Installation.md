@@ -5,13 +5,13 @@ Maven:
 <dependency>
     <groupId>dev.redcoke</groupId>
     <artifactId>mcserverping</artifactId>
-    <version>0.1.2</version>
+    <version>0.1.3</version>
 </dependency>
 ```
 
 Gradle:
 ```
-implementation 'dev.redcoke:mcserverping:0.1.2'
+implementation 'dev.redcoke:mcserverping:0.1.3'
 ```
 
 Any questions? [join our discord server for help!](https://discord.gg/7BRGs6F)
